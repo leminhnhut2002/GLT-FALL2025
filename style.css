@@ -1,0 +1,65 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f9fa;
+  background-image: url("z7161971006559_2972415f13633f12e5d6046b9d386b7d.jpg"); /* 🔹 Thay bằng đường dẫn ảnh của bạn */
+  background-size: cover; /* Ảnh phủ toàn màn hình */
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 40px;
+}
+
+/* Container chính */
+.quiz-container {
+  max-width: 600px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.9); /* 🔹 Làm mờ nền trong suốt để thấy ảnh phía sau */
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  padding: 20px 30px;
+}
+
+/* Tiêu đề */
+h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Câu hỏi */
+.question {
+  margin-bottom: 25px;
+}
+
+/* Các lựa chọn */
+.option {
+  display: block;
+  background: #f1f1f1;
+  padding: 10px 15px;
+  margin: 8px 0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.option:hover {
+  background: #e2e2e2;
+}
+
+/* Khi chọn đúng */
+.correct {
+  background-color: #c6f6d5;
+  border: 2px solid #38a169;
+  color: #22543d;
+}
+
+/* Khi chọn sai */
+.wrong {
+  background-color: #fed7d7;
+  border: 2px solid #e53e3e;
+  color: #742a2a;
+}
+
+/* Khóa khi đã chọn */
+.disabled {
+  pointer-events: none;
+  opacity: 0.8;
+}
